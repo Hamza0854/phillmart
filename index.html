@@ -114,9 +114,13 @@
   <nav class="navbar navbar-expand-lg" id="mainNav" aria-label="Main navigation">
     <div class="container">
       <a class="navbar-brand brand" href="#top" aria-label="Pillmart Pharmacy & Clinic — home">
-        <img src="assets/images/pillmart-logo.png" alt="Pillmart Pharmacy & Clinic" width="125" height="48" class="brand-logo">
+        <img src="assets/images/pillmart-logo.png" alt="Pillmart Pharmacy & Clinic" width="214" height="82" class="brand-logo">
         <span class="brand-text" aria-hidden="true"><strong>Pill Mart</strong><small>Pharmacy &amp; Clinic</small></span>
       </a>
+            <div class="mobile-head d-lg-none">
+        <!-- <span class="mh-status"><span class="status-dot status-dot-pulse" aria-hidden="true"></span>Open 24/7</span> -->
+        <a href="tel:+233322046483" class="mh-call" aria-label="Call Pillmart 24/7 on 0322 046 483"><i class="bi bi-telephone-fill" aria-hidden="true"></i></a>
+      </div>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="toggler-bar"></span><span class="toggler-bar"></span><span class="toggler-bar"></span>
@@ -139,29 +143,49 @@
       </div>
     </div>
   </nav>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
 </header>
 
 <main id="main">
 
   <!-- Hero -->
   <section class="hero" id="top">
-    <div class="container">
-      <div class="row align-items-center gy-3 gx-xl-5">
+    <svg class="hero-deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+      <rect x="62" y="8" width="76" height="184" rx="38" fill="none" stroke="currentColor" stroke-width="2"/>
+      <line x1="62" y1="100" x2="138" y2="100" stroke="currentColor" stroke-width="2"/>
+    </svg>
+        <span class="shape shape-plus" style="--x:47%;--y:12%;--s:22px" aria-hidden="true"></span>
+    <span class="shape shape-plus is-soft hide-sm" style="--x:4%;--y:20%;--s:16px" aria-hidden="true"></span>
+    <span class="shape shape-ring hide-sm" style="--x:44%;--y:70%;--s:110px" aria-hidden="true"></span>
+    <div class="container position-relative">
+      <div class="row align-items-center gy-5 gx-xl-5">
         <div class="col-lg-6">
-          <p class="hero-kicker hero-anim">Pillmart Pharmacy &amp; Clinic, Kumasi</p>
+          <p class="hero-kicker hero-anim"><span class="kicker-line" aria-hidden="true"></span>Pillmart Pharmacy &amp; Clinic, Kumasi</p>
           <h1 class="hero-title hero-anim" style="--d:1">24-hour clinic, dialysis and pharmacy care in Kumasi</h1>
           <p class="hero-lead hero-anim" style="--d:2">See a doctor, complete your lab tests, attend dialysis and collect your medicines in one visit. Two branches, open day and night, for NHIS and private patients.</p>
           <div class="hero-actions hero-anim" style="--d:3">
-            <a href="#book" class="btn btn-brand btn-lg">Book an appointment</a>
-            <a href="#prescriptions" class="btn btn-outline-ink btn-lg">Send a prescription</a>
+            <a href="#book" class="btn btn-brand btn-lg"><span class="d-sm-none">Book a visit</span><span class="d-none d-sm-inline">Book an appointment</span> <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i></a>
+            <a href="#prescriptions" class="btn btn-outline-ink btn-lg"><span class="d-sm-none">Prescription</span><span class="d-none d-sm-inline">Send a prescription</span></a>
           </div>
           <p class="hero-emergency hero-anim" style="--d:4"><i class="bi bi-telephone-inbound" aria-hidden="true"></i> Urgent? Call <a href="tel:+233322046483">0322 046 483</a> — answered 24/7</p>
+                    <ul class="hero-trust hero-anim d-lg-none" style="--d:4">
+            <li><i class="bi bi-clock-history" aria-hidden="true"></i><span><strong>24/7</strong>Always open</span></li>
+            <li><i class="bi bi-patch-check" aria-hidden="true"></i><span><strong>NHIS</strong>Accepted</span></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span><strong>2</strong>Branches</span></li>
+          </ul>
         </div>
 
         <div class="col-lg-6">
           <div class="hero-media hero-anim" style="--d:2">
             <div class="media media-hero">
               <img src="assets/images/pillmart-counter.webp" alt="Pharmacist at the Pillmart Pharmacy & Clinic dispensing counter in Kumasi" width="960" height="1000" fetchpriority="high">
+              <div class="time-chip">
+                <!-- <span class="status-dot status-dot-pulse" aria-hidden="true"></span> -->
+                <span>Kumasi <strong data-kumasi-time>--:--</strong> · Open now</span>
+              </div>
+            </div>
+            <div class="hero-inset media" aria-hidden="true">
+              <img src="assets/images/laboratory.jpg" alt="" width="400" height="400">
             </div>
             <div class="hours-panel">
               <div class="hours-item">
@@ -186,24 +210,24 @@
   <!-- Quick access -->
   <section class="quick" aria-label="Quick access">
     <div class="container">
-      <div class="quick-grid">
+      <div class="quick-grid hero-anim" style="--d:5">
         <a href="#book" class="quick-item">
-          <i class="bi bi-calendar2-check" aria-hidden="true"></i>
+          <i class="bi bi-calendar2-check quick-icon" aria-hidden="true"></i>
           <span><strong>Book an appointment</strong><small>OPD or specialist clinic</small></span>
           <i class="bi bi-arrow-right quick-arrow" aria-hidden="true"></i>
         </a>
         <a href="#prescriptions" class="quick-item">
-          <i class="bi bi-capsule" aria-hidden="true"></i>
+          <i class="bi bi-capsule quick-icon" aria-hidden="true"></i>
           <span><strong>Send a prescription</strong><small>Pickup or same-day delivery</small></span>
           <i class="bi bi-arrow-right quick-arrow" aria-hidden="true"></i>
         </a>
         <a href="#services" class="quick-item" data-tab="tab-dialysis">
-          <i class="bi bi-droplet-half" aria-hidden="true"></i>
+          <i class="bi bi-droplet-half quick-icon" aria-hidden="true"></i>
           <span><strong>Dialysis sessions</strong><small>Scheduled &amp; urgent</small></span>
           <i class="bi bi-arrow-right quick-arrow" aria-hidden="true"></i>
         </a>
         <a href="#branches" class="quick-item">
-          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+          <i class="bi bi-geo-alt quick-icon" aria-hidden="true"></i>
           <span><strong>Find a branch</strong><small>Ahinsan &amp; SG Mall</small></span>
           <i class="bi bi-arrow-right quick-arrow" aria-hidden="true"></i>
         </a>
@@ -211,18 +235,82 @@
     </div>
   </section>
 
-  <!-- Why Pillmart -->
+  <!-- Why Pillmart: live 24h dial + numbers -->
   <section class="section section-tight" aria-labelledby="why-title">
     <div class="container">
       <div class="row gy-4 align-items-end mb-4 mb-lg-5">
         <div class="col-lg-6"><h2 class="section-title reveal" id="why-title">Licensed, accredited and open around the clock</h2></div>
         <div class="col-lg-5 offset-lg-1"><p class="section-lead reveal">Every Pillmart service is delivered by registered clinicians and pharmacists, under the standards set by Ghana’s health regulators.</p></div>
       </div>
-      <div class="facts">
-        <div class="fact reveal"><span class="fact-value">NHIS</span><h3>Accredited clinic &amp; pharmacy</h3><p>Use your active NHIS card for consultations and medicines.</p></div>
-        <div class="fact reveal" style="--d:1"><span class="fact-value">HeFRA</span><h3>Licensed facility</h3><p>Registered with HeFRA and the Pharmacy Council of Ghana. FDA-approved medicines only.</p></div>
-        <div class="fact reveal" style="--d:2"><span class="fact-value">24/7</span><h3>Two branches, always open</h3><p>Clinic, laboratory and pharmacy at Ahinsan and SG Mall.</p></div>
-        <div class="fact reveal" style="--d:3"><span class="fact-value">7</span><h3>Specialist clinics</h3><p>From renal care to paediatrics, linked to our in-house lab.</p></div>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="clock-card reveal" id="clockCard">
+            <div class="clock-top">
+              <span class="clock-label">Kumasi time</span>
+              <span class="clock-live"><span class="status-dot status-dot-pulse" aria-hidden="true"></span>Live</span>
+            </div>
+            <div class="dial-wrap">
+              <svg class="dial" viewBox="0 0 240 240" role="img" aria-labelledby="dialTitle">
+                <title id="dialTitle">24-hour dial showing that Pillmart is open at every hour of the day</title>
+                <circle class="dial-track" cx="120" cy="120" r="96"/>
+                <circle class="dial-seg" cx="120" cy="120" r="96" transform="rotate(-90 120 120)"/>
+                <circle class="dial-active" id="dialActive" cx="120" cy="120" r="96" transform="rotate(-90 120 120)"/>
+                <g id="dialTicks"></g>
+                <text x="120" y="58" class="dial-num">00</text>
+                <text x="184" y="121" class="dial-num">06</text>
+                <text x="120" y="186" class="dial-num">12</text>
+                <text x="56" y="121" class="dial-num">18</text>
+                <g class="dial-hand" id="dialHand"><circle class="dial-marker" cx="120" cy="24" r="8"/></g>
+              </svg>
+              <div class="dial-center">
+                <strong data-kumasi-time>--:--</strong>
+                <span id="kumasiWindow">Open now</span>
+              </div>
+            </div>
+            <ul class="dial-legend" id="dialLegend">
+              <li data-window="1">Morning <span>06–12 · Open</span></li>
+              <li data-window="2">Afternoon <span>12–18 · Open</span></li>
+              <li data-window="3">Evening <span>18–24 · Open</span></li>
+              <li data-window="0">Night <span>00–06 · Open</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="facts">
+            <div class="fact reveal">
+              <span class="fact-value"><span data-count="24">24</span><small>hrs</small></span>
+              <h3>Open every hour, every day</h3>
+              <p>Clinic, laboratory and pharmacy services never close.</p>
+            </div>
+            <div class="fact reveal" style="--d:1">
+              <span class="fact-value"><span data-count="2">2</span><small>branches</small></span>
+              <h3>Ahinsan &amp; SG Mall</h3>
+              <p>Walk in to whichever branch is closest to you.</p>
+            </div>
+            <div class="fact reveal" style="--d:2">
+              <span class="fact-value"><span data-count="7">7</span><small>clinics</small></span>
+              <h3>Specialist outpatient units</h3>
+              <p>From renal care to paediatrics, linked to our in-house lab.</p>
+            </div>
+            <div class="fact reveal" style="--d:3">
+              <span class="fact-value"><span data-count="5">5</span><small>services</small></span>
+              <h3>Under one roof</h3>
+              <p>OPD, dialysis, laboratory, eye care and pharmacy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accred reveal">
+        <span class="accred-label">Accredited &amp; licensed</span>
+        <ul class="list-unstyled mb-0">
+          <li><i class="bi bi-patch-check-fill" aria-hidden="true"></i>NHIS accredited</li>
+          <li><i class="bi bi-patch-check-fill" aria-hidden="true"></i>HeFRA licensed</li>
+          <li><i class="bi bi-patch-check-fill" aria-hidden="true"></i>Pharmacy Council of Ghana</li>
+          <li><i class="bi bi-patch-check-fill" aria-hidden="true"></i>FDA-approved medicines</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -236,22 +324,24 @@
       </div>
 
       <div class="services reveal">
-        <div class="services-nav nav" role="tablist" aria-label="Services">
-          <button class="services-tab active" id="tab-dialysis" data-bs-toggle="tab" data-bs-target="#pane-dialysis" type="button" role="tab" aria-controls="pane-dialysis" aria-selected="true">
-            <i class="bi bi-droplet-half" aria-hidden="true"></i><span><strong>Renal &amp; Dialysis</strong><small>Hemodialysis unit</small></span>
-          </button>
-          <button class="services-tab" id="tab-opd" data-bs-toggle="tab" data-bs-target="#pane-opd" type="button" role="tab" aria-controls="pane-opd" aria-selected="false">
-            <i class="bi bi-hospital" aria-hidden="true"></i><span><strong>General practice</strong><small>OPD · 24/7</small></span>
-          </button>
-          <button class="services-tab" id="tab-pharmacy" data-bs-toggle="tab" data-bs-target="#pane-pharmacy" type="button" role="tab" aria-controls="pane-pharmacy" aria-selected="false">
-            <i class="bi bi-capsule" aria-hidden="true"></i><span><strong>Pharmacy</strong><small>Retail &amp; e-pharmacy · 24/7</small></span>
-          </button>
-          <button class="services-tab" id="tab-lab" data-bs-toggle="tab" data-bs-target="#pane-lab" type="button" role="tab" aria-controls="pane-lab" aria-selected="false">
-            <i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><span><strong>Laboratory</strong><small>Diagnostics · 24/7</small></span>
-          </button>
-          <button class="services-tab" id="tab-eye" data-bs-toggle="tab" data-bs-target="#pane-eye" type="button" role="tab" aria-controls="pane-eye" aria-selected="false">
-            <i class="bi bi-eye" aria-hidden="true"></i><span><strong>Eye clinic</strong><small>Ophthalmology</small></span>
-          </button>
+        <div class="services-nav-wrap">
+          <div class="services-nav nav" role="tablist" aria-label="Services">
+            <button class="services-tab active" id="tab-dialysis" data-bs-toggle="tab" data-bs-target="#pane-dialysis" type="button" role="tab" aria-controls="pane-dialysis" aria-selected="true">
+              <i class="bi bi-droplet-half" aria-hidden="true"></i><span><strong>Renal &amp; Dialysis</strong><small>Hemodialysis unit</small></span>
+            </button>
+            <button class="services-tab" id="tab-opd" data-bs-toggle="tab" data-bs-target="#pane-opd" type="button" role="tab" aria-controls="pane-opd" aria-selected="false">
+              <i class="bi bi-hospital" aria-hidden="true"></i><span><strong>General practice</strong><small>OPD · 24/7</small></span>
+            </button>
+            <button class="services-tab" id="tab-pharmacy" data-bs-toggle="tab" data-bs-target="#pane-pharmacy" type="button" role="tab" aria-controls="pane-pharmacy" aria-selected="false">
+              <i class="bi bi-capsule" aria-hidden="true"></i><span><strong>Pharmacy</strong><small>Retail &amp; e-pharmacy · 24/7</small></span>
+            </button>
+            <button class="services-tab" id="tab-lab" data-bs-toggle="tab" data-bs-target="#pane-lab" type="button" role="tab" aria-controls="pane-lab" aria-selected="false">
+              <i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><span><strong>Laboratory</strong><small>Diagnostics · 24/7</small></span>
+            </button>
+            <button class="services-tab" id="tab-eye" data-bs-toggle="tab" data-bs-target="#pane-eye" type="button" role="tab" aria-controls="pane-eye" aria-selected="false">
+              <i class="bi bi-eye" aria-hidden="true"></i><span><strong>Eye clinic</strong><small>Ophthalmology</small></span>
+            </button>
+          </div>
         </div>
 
         <div class="tab-content services-panes">
@@ -259,6 +349,7 @@
             <div class="pane">
               <div class="media pane-media"><img src="assets/images/renal-care.webp" alt="Dialysis machine beside a reclining treatment chair in the Pillmart Renal & Dialysis Unit" width="800" height="600" loading="lazy"></div>
               <div class="pane-body">
+                <span class="pane-tag">Renal care</span>
                 <h3>Renal &amp; Dialysis Unit</h3>
                 <p>A dedicated outpatient hemodialysis unit with modern dialysis machines, reverse-osmosis water purification and nephrology supervision.</p>
                 <ul class="check-list">
@@ -276,8 +367,9 @@
 
           <div class="tab-pane fade" id="pane-opd" role="tabpanel" aria-labelledby="tab-opd" tabindex="0">
             <div class="pane">
-              <div class="media pane-media"><img src="assets/images/opd.jpg" alt="Pillmart patient lounge where outpatients wait to be seen" width="800" height="600" loading="lazy"></div>
+              <div class="media pane-media"><img src="assets/images/opd.jpg" alt="Pillmart outpatient consultation area" width="800" height="600" loading="lazy"></div>
               <div class="pane-body">
+                <span class="pane-tag">Open 24/7</span>
                 <h3>General practice &amp; outpatients</h3>
                 <p>Day and night consultations for acute illness, malaria, respiratory infections, minor procedures and urgent reviews.</p>
                 <ul class="check-list">
@@ -296,6 +388,7 @@
             <div class="pane">
               <div class="media pane-media"><img src="assets/images/pharmacy.jpg" alt="Pharmacist at the Pillmart prescription counter" width="800" height="600" loading="lazy"></div>
               <div class="pane-body">
+                <span class="pane-tag">Open 24/7</span>
                 <h3>Retail &amp; e-pharmacy</h3>
                 <p>Genuine, FDA-approved medicines, cold-chain insulin and renal biologics, and wellness products — available around the clock.</p>
                 <ul class="check-list">
@@ -314,6 +407,7 @@
             <div class="pane">
               <div class="media pane-media"><img src="assets/images/laboratory.jpg" alt="Pillmart diagnostic laboratory" width="800" height="600" loading="lazy"></div>
               <div class="pane-body">
+                <span class="pane-tag">Open 24/7</span>
                 <h3>Diagnostic laboratory</h3>
                 <p>Haematology, clinical chemistry, renal function and cardiac diagnostics with quick turnaround, day and night.</p>
                 <ul class="check-list">
@@ -332,6 +426,7 @@
             <div class="pane">
               <div class="media pane-media"><img src="assets/images/eye-clinic.avif" alt="Eye examination room with slit lamp and eye chart at Pillmart" width="800" height="600" loading="lazy"></div>
               <div class="pane-body">
+                <span class="pane-tag">New</span>
                 <h3>Eye clinic &amp; ophthalmology</h3>
                 <p>Eye examinations, screening and treatment for common eye conditions, with prescribed eye drops ready at our pharmacy counter.</p>
                 <ul class="check-list">
@@ -353,6 +448,8 @@
 
   <!-- Specialists -->
   <section class="section" id="specialists" aria-labelledby="spec-title">
+        <span class="shape shape-ring" style="--x:-60px;--y:55%;--s:220px" aria-hidden="true"></span>
+    <span class="shape shape-plus hide-sm" style="--x:30%;--y:8%;--s:18px" aria-hidden="true"></span>
     <div class="container">
       <div class="row gy-5 gx-xl-5">
         <div class="col-lg-4">
@@ -360,6 +457,7 @@
             <h2 class="section-title reveal" id="spec-title">Specialist clinics</h2>
             <p class="section-lead reveal">Seven outpatient units, each connected to our laboratory and pharmacy, so tests, results and medicines are handled in the same visit.</p>
             <div class="help-card reveal">
+              <span class="help-icon" aria-hidden="true"><i class="bi bi-headset"></i></span>
               <h3>Not sure which clinic you need?</h3>
               <p>Describe your symptoms and our team will direct you to the right clinician.</p>
               <a href="tel:+233322046483" class="btn btn-brand w-100"><i class="bi bi-telephone" aria-hidden="true"></i> 0322 046 483</a>
@@ -371,37 +469,37 @@
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-droplet-half" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>Renal &amp; Dialysis</h3><p>Chronic and acute hemodialysis, nephrology reviews, kidney-function monitoring and renal medication management.</p></div>
-              <a href="#book" class="clinic-link" data-dept="Renal &amp; Dialysis Unit" aria-label="Book Renal & Dialysis clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="Renal &amp; Dialysis Unit" aria-label="Book Renal & Dialysis clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-heart-pulse" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>Cardiology &amp; Hypertension</h3><p>Blood-pressure control, ECG assessment, heart-failure follow-up and tailored antihypertensive therapy.</p></div>
-              <a href="#book" class="clinic-link" data-dept="Cardiology &amp; Hypertension" aria-label="Book Cardiology clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="Cardiology &amp; Hypertension" aria-label="Book Cardiology clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-activity" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>Diabetes &amp; Endocrinology</h3><p>Type 1 and Type 2 diabetes care, HbA1c tracking, thyroid disorders, insulin titration and dietary counselling.</p></div>
-              <a href="#book" class="clinic-link" data-dept="Diabetes &amp; Endocrinology" aria-label="Book Diabetes clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="Diabetes &amp; Endocrinology" aria-label="Book Diabetes clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-gender-female" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>Obstetrics &amp; Gynaecology</h3><p>Antenatal and postnatal care, fertility evaluation, family planning and women’s reproductive health.</p></div>
-              <a href="#book" class="clinic-link" data-dept="Obstetrics &amp; Gynaecology" aria-label="Book Obstetrics & Gynaecology clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="Obstetrics &amp; Gynaecology" aria-label="Book Obstetrics & Gynaecology clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-balloon-heart" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>Paediatrics &amp; Child Health</h3><p>Newborn and childhood care, growth monitoring, childhood asthma, fevers and weight-accurate dosing.</p></div>
-              <a href="#book" class="clinic-link" data-dept="Paediatrics &amp; Child Health" aria-label="Book Paediatrics clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="Paediatrics &amp; Child Health" aria-label="Book Paediatrics clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-ear" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>ENT &amp; General Surgery</h3><p>Ear, nose and throat care, sinusitis, surgical outpatient reviews, hernia screening and minor excisions.</p></div>
-              <a href="#book" class="clinic-link" data-dept="ENT &amp; General Surgery" aria-label="Book ENT & General Surgery clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="ENT &amp; General Surgery" aria-label="Book ENT & General Surgery clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
             <li class="clinic reveal">
               <span class="clinic-icon"><i class="bi bi-eye" aria-hidden="true"></i></span>
               <div class="clinic-body"><h3>Eye Clinic &amp; Ophthalmology</h3><p>Eye exams, glaucoma, cataract and diabetic eye screening, eye injuries and spectacle prescriptions.</p></div>
-              <a href="#book" class="clinic-link" data-dept="Eye clinic (ophthalmology)" aria-label="Book Eye clinic">Book</a>
+              <a href="#book" class="clinic-link" data-dept="Eye clinic (ophthalmology)" aria-label="Book Eye clinic"><span>Book</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </li>
           </ul>
         </div>
@@ -411,17 +509,22 @@
 
   <!-- How your visit works -->
   <section class="section section-ink" id="how-it-works" aria-labelledby="how-title">
+        <span class="shape shape-ring is-light" style="--x:-80px;--y:45%;--s:280px" aria-hidden="true"></span>
+    <span class="shape shape-plus hide-sm" style="--x:88%;--y:70%;--s:20px" aria-hidden="true"></span>
     <div class="container">
       <div class="section-head reveal">
         <h2 class="section-title" id="how-title">How your visit works</h2>
         <p class="section-lead">Consultation, tests and medicines in one place — with your prescription sent digitally, not on paper.</p>
       </div>
-      <ol class="steps list-unstyled mb-0">
-        <li class="step reveal"><span class="step-num">Step 1</span><h3>Consultation</h3><p>Walk in or book ahead at either branch, with NHIS or private billing.</p></li>
-        <li class="step reveal" style="--d:1"><span class="step-num">Step 2</span><h3>Diagnostics</h3><p>Blood glucose, lipids, malaria, HbA1c and ECG, with results sent to your clinician.</p></li>
-        <li class="step reveal" style="--d:2"><span class="step-num">Step 3</span><h3>E-prescription</h3><p>Your prescription goes directly to our licensed pharmacists.</p></li>
-        <li class="step reveal" style="--d:3"><span class="step-num">Step 4</span><h3>Collection or delivery</h3><p>Collect at the counter, or receive a sealed delivery in Kumasi and pay by Mobile Money.</p></li>
-      </ol>
+      <div class="steps-wrap reveal">
+        <div class="steps-line" aria-hidden="true"><span></span></div>
+        <ol class="steps list-unstyled mb-0">
+          <li class="step"><span class="step-icon"><i class="bi bi-person-badge" aria-hidden="true"></i></span><span class="step-num">Step 1</span><h3>Consultation</h3><p>Walk in or book ahead at either branch, with NHIS or private billing.</p></li>
+          <li class="step"><span class="step-icon"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i></span><span class="step-num">Step 2</span><h3>Diagnostics</h3><p>Blood glucose, lipids, malaria, HbA1c and ECG, with results sent to your clinician.</p></li>
+          <li class="step"><span class="step-icon"><i class="bi bi-phone" aria-hidden="true"></i></span><span class="step-num">Step 3</span><h3>E-prescription</h3><p>Your prescription goes directly to our licensed pharmacists.</p></li>
+          <li class="step"><span class="step-icon"><i class="bi bi-bag-check" aria-hidden="true"></i></span><span class="step-num">Step 4</span><h3>Collection or delivery</h3><p>Collect at the counter, or receive a sealed delivery in Kumasi and pay by Mobile Money.</p></li>
+        </ol>
+      </div>
     </div>
   </section>
 
@@ -438,14 +541,26 @@
               <li class="reveal"><span class="info-num">02</span><div><h3>Counselling and payment</h3><p>We explain the dosage and send an itemised MTN MoMo / Telecel Cash invoice, or you pay at the counter.</p></div></li>
               <li class="reveal"><span class="info-num">03</span><div><h3>Pickup or delivery</h3><p>Collect at either branch, or receive a tamper-sealed delivery at your door.</p></div></li>
             </ul>
+            <div class="pay-card reveal">
+              <h3>Ways to pay</h3>
+              <ul class="pay-list list-unstyled mb-0">
+                <li><i class="bi bi-phone-fill" aria-hidden="true"></i>MTN MoMo</li>
+                <li><i class="bi bi-phone-fill" aria-hidden="true"></i>Telecel Cash</li>
+                <li><i class="bi bi-card-checklist" aria-hidden="true"></i>NHIS</li>
+                <li><i class="bi bi-cash-stack" aria-hidden="true"></i>At the counter</li>
+              </ul>
+            </div>
           </div>
         </div>
 
         <div class="col-lg-7">
           <form class="form-card reveal" id="rxForm" novalidate aria-labelledby="rxFormTitle">
             <div class="form-card-head">
-              <h3 id="rxFormTitle">Prescription request</h3>
-              <p>Fields marked <span class="req">*</span> are required.</p>
+              <span class="form-icon" aria-hidden="true"><i class="bi bi-prescription2"></i></span>
+              <div>
+                <h3 id="rxFormTitle">Prescription request</h3>
+                <p>Fields marked <span class="req">*</span> are required.</p>
+              </div>
             </div>
             <div class="row g-3">
               <div class="col-md-6">
@@ -519,8 +634,8 @@
                 <div class="invalid-feedback">Please enter a valid email address.</div>
               </div>
               <div class="col-12">
-                <button type="submit" class="btn btn-brand btn-lg w-100">Send to a pharmacist</button>
-                <p class="form-note">A pharmacist will call or WhatsApp you to confirm. For emergencies call <a href="tel:+233322046483">0322 046 483</a>.</p>
+                <button type="submit" class="btn btn-brand btn-lg w-100">Send to a pharmacist <i class="bi bi-send" aria-hidden="true"></i></button>
+                <p class="form-note"><i class="bi bi-lock" aria-hidden="true"></i> A pharmacist will call or WhatsApp you to confirm. For emergencies call <a href="tel:+233322046483">0322 046 483</a>.</p>
                 <div class="form-success d-none" role="status" aria-live="polite"><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>WhatsApp has opened with your request. Press send to reach our pharmacist.</span></div>
               </div>
             </div>
@@ -539,7 +654,7 @@
             <h2 class="section-title reveal" id="book-title">Book an appointment</h2>
             <p class="section-lead reveal">Choose a department, branch and time. Our front desk will call you to confirm the slot.</p>
             <div class="bring-card reveal">
-              <h3>What to bring</h3>
+              <h3><i class="bi bi-bag-heart" aria-hidden="true"></i> What to bring</h3>
               <ul class="check-list mb-0">
                 <li>Your active NHIS card, if using NHIS</li>
                 <li>Current medicines or previous lab results</li>
@@ -556,8 +671,11 @@
         <div class="col-lg-7">
           <form class="form-card reveal" id="bookForm" novalidate aria-labelledby="bookFormTitle">
             <div class="form-card-head">
-              <h3 id="bookFormTitle">Appointment request</h3>
-              <p>Fields marked <span class="req">*</span> are required.</p>
+              <span class="form-icon" aria-hidden="true"><i class="bi bi-calendar2-check"></i></span>
+              <div>
+                <h3 id="bookFormTitle">Appointment request</h3>
+                <p>Fields marked <span class="req">*</span> are required.</p>
+              </div>
             </div>
             <div class="row g-3">
               <div class="col-md-6">
@@ -624,7 +742,7 @@
                 <div class="invalid-feedback">Please enter a valid email address.</div>
               </div>
               <div class="col-12">
-                <button type="submit" class="btn btn-brand btn-lg w-100">Request appointment</button>
+                <button type="submit" class="btn btn-brand btn-lg w-100">Request appointment <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i></button>
                 <p class="form-note">We’ll call to confirm. In an emergency, come straight in or call <a href="tel:+233322046483">0322 046 483</a>.</p>
                 <div class="form-success d-none" role="status" aria-live="polite"><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>WhatsApp has opened with your booking. Press send and we’ll confirm your slot.</span></div>
               </div>
@@ -640,14 +758,20 @@
     <div class="container">
       <div class="row gy-5 gx-xl-5 align-items-center">
         <div class="col-lg-5">
-          <div class="leader reveal">
+          <div class="leader reveal reveal-img">
+                        <span class="shape shape-plus" style="--x:calc(100% - 18px);--y:-14px;--s:30px;z-index:3" aria-hidden="true"></span>
+            <span class="shape shape-ring hide-sm" style="--x:-40px;--y:-40px;--s:120px" aria-hidden="true"></span>
             <div class="media media-leader">
               <img src="assets/images/dr-francis-poku.jpg" alt="Dr. Francis Kwame Poku, Proprietor of Pillmart Pharmacy & Clinic" width="700" height="820" loading="lazy">
               <span class="media-initials" aria-hidden="true">FKP</span>
+              <div class="leader-badge">
+                <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                <span><strong>PharmD</strong>Registered Pharmacist, Ghana</span>
+              </div>
             </div>
             <div class="leader-caption">
               <strong>Dr. Francis Kwame Poku</strong>
-              <span>PharmD · Proprietor &amp; Managing Director</span>
+              <span>Proprietor &amp; Managing Director</span>
             </div>
           </div>
         </div>
@@ -663,9 +787,9 @@
             <footer>— Dr. Francis Kwame Poku</footer>
           </blockquote>
           <dl class="about-points reveal">
-            <div><dt>Clinical excellence</dt><dd>PharmD-led medication safety and counselling</dd></div>
-            <div><dt>Integrated care</dt><dd>OPD, lab, dialysis and pharmacy in one visit</dd></div>
-            <div><dt>Community advocacy</dt><dd>Free monthly BP and blood-glucose screening</dd></div>
+            <div><dt><i class="bi bi-shield-plus" aria-hidden="true"></i>Clinical excellence</dt><dd>PharmD-led medication safety and counselling</dd></div>
+            <div><dt><i class="bi bi-diagram-3" aria-hidden="true"></i>Integrated care</dt><dd>OPD, lab, dialysis and pharmacy in one visit</dd></div>
+            <div><dt><i class="bi bi-people" aria-hidden="true"></i>Community advocacy</dt><dd>Free monthly BP and blood-glucose screening</dd></div>
           </dl>
         </div>
       </div>
@@ -681,12 +805,13 @@
       </div>
       <div class="row g-4">
         <div class="col-lg-5">
-          <figure class="programme-feature reveal mb-0">
+          <figure class="programme-feature reveal reveal-img mb-0">
             <div class="media media-programme">
               <img src="assets/images/community-screening.webp" alt="Nurse checking a woman’s blood pressure at a Pillmart community health screening" width="800" height="900" loading="lazy">
+              <span class="programme-free">Free</span>
             </div>
             <figcaption>
-              <span class="programme-day">First Saturday, monthly</span>
+              <span class="programme-day"><i class="bi bi-calendar-event" aria-hidden="true"></i>First Saturday, monthly</span>
               <h3>Free community health screening</h3>
               <p>Blood pressure, BMI and blood-glucose checks at both branches, plus outreach to local markets and congregations.</p>
               <a href="https://wa.me/233598600862?text=Hello%20Pillmart%2C%20when%20is%20your%20next%20free%20community%20health%20screening%3F" class="link-arrow" target="_blank" rel="noopener">Ask about the next date <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
@@ -695,16 +820,22 @@
         </div>
         <div class="col-lg-7 d-flex flex-column gap-4">
           <article class="programme reveal">
-            <span class="programme-day">Tuesdays &amp; Thursdays</span>
-            <h3>Chronic care club: blood pressure &amp; diabetes</h3>
-            <p>Monthly monitoring for people living with hypertension and diabetes, including doctor reviews, HbA1c checks and pre-scheduled refills.</p>
-            <a href="#book" class="link-arrow" data-dept="Diabetes &amp; Endocrinology">Enrol <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <span class="programme-icon" aria-hidden="true"><i class="bi bi-heart-pulse"></i></span>
+            <div>
+              <span class="programme-day"><i class="bi bi-calendar-event" aria-hidden="true"></i>Tuesdays &amp; Thursdays</span>
+              <h3>Chronic care club: blood pressure &amp; diabetes</h3>
+              <p>Monthly monitoring for people living with hypertension and diabetes, including doctor reviews, HbA1c checks and pre-scheduled refills.</p>
+              <a href="#book" class="link-arrow" data-dept="Diabetes &amp; Endocrinology">Enrol <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
           </article>
           <article class="programme reveal">
-            <span class="programme-day">Walk-in &amp; phone</span>
-            <h3>Pharmacist medication counselling</h3>
-            <p>Private time with a licensed pharmacist to review interactions, inhaler technique, children’s dosing and herbal–drug safety.</p>
-            <a href="https://wa.me/233598600862?text=Hello%20Pillmart%20pharmacist%2C%20I%20have%20a%20question%20about%20my%20medication." class="link-arrow" target="_blank" rel="noopener">Ask a pharmacist <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <span class="programme-icon" aria-hidden="true"><i class="bi bi-capsule-pill"></i></span>
+            <div>
+              <span class="programme-day"><i class="bi bi-clock" aria-hidden="true"></i>Walk-in &amp; phone</span>
+              <h3>Pharmacist medication counselling</h3>
+              <p>Private time with a licensed pharmacist to review interactions, inhaler technique, children’s dosing and herbal–drug safety.</p>
+              <a href="https://wa.me/233598600862?text=Hello%20Pillmart%20pharmacist%2C%20I%20have%20a%20question%20about%20my%20medication." class="link-arrow" target="_blank" rel="noopener">Ask a pharmacist <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
           </article>
         </div>
       </div>
@@ -722,24 +853,30 @@
         <button type="button" class="gallery-item gallery-item-lg media reveal" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/pillmart-interior.webp" data-caption="The pharmacy floor">
           <img src="assets/images/pillmart-interior.webp" alt="Pillmart pharmacy floor with shelves of medicines, seating and the dispensing counter" width="1200" height="900" loading="lazy">
           <span class="gallery-caption">The pharmacy floor</span>
+          <span class="gallery-zoom" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
         </button>
-        <button type="button" class="gallery-item media reveal" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/prescription-counter.avif" data-caption="Prescription counter">
+        <button type="button" class="gallery-item media reveal" style="--d:1" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/prescription-counter.avif" data-caption="Prescription counter">
           <img src="assets/images/prescription-counter.avif" alt="Pharmacist at the Pillmart prescription counter" width="800" height="600" loading="lazy">
           <span class="gallery-caption">Prescription counter</span>
+          <span class="gallery-zoom" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
         </button>
-        <button type="button" class="gallery-item media reveal" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/pillmart-neon-counter.webp" data-caption="Dispensing counter">
+        <button type="button" class="gallery-item media reveal" style="--d:2" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/pillmart-neon-counter.webp" data-caption="Dispensing counter">
           <img src="assets/images/pillmart-neon-counter.webp" alt="Pillmart dispensing counter beneath an illuminated Clinic & Pharmacy sign" width="800" height="600" loading="lazy">
           <span class="gallery-caption">Dispensing counter</span>
+          <span class="gallery-zoom" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
         </button>
-        <button type="button" class="gallery-item media reveal" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/patient-lounge.avif" data-caption="Patient lounge">
+        <button type="button" class="gallery-item media reveal" style="--d:1" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/patient-lounge.avif" data-caption="Patient lounge">
           <img src="assets/images/patient-lounge.avif" alt="Pillmart patient lounge with sofas and a television" width="800" height="600" loading="lazy">
           <span class="gallery-caption">Patient lounge</span>
+          <span class="gallery-zoom" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
         </button>
-        <button type="button" class="gallery-item media reveal" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/pillmart-counter.webp" data-caption="Front counter">
+        <button type="button" class="gallery-item media reveal" style="--d:2" data-bs-toggle="modal" data-bs-target="#galleryModal" data-full="assets/images/pillmart-counter.webp" data-caption="Front counter">
           <img src="assets/images/pillmart-counter.webp" alt="Pillmart front counter with stocked medicine shelves" width="800" height="600" loading="lazy">
           <span class="gallery-caption">Front counter</span>
+          <span class="gallery-zoom" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
         </button>
       </div>
+      <p class="gallery-hint d-sm-none" aria-hidden="true"><i class="bi bi-hand-index"></i> Swipe to see more</p>
     </div>
   </section>
 
@@ -757,34 +894,36 @@
               <iframe title="Map of Pillmart Ahinsan branch" src="https://maps.google.com/maps?q=Ahinsan%20Lake%20Road%20Kumasi%20Ghana&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
             <div class="branch-body">
-              <div class="branch-top"><h3>Ahinsan</h3><span class="open-badge"><span class="status-dot" aria-hidden="true"></span>Open 24/7</span></div>
-              <address>Plot 6 Block J, Ahinsan (Off Lake Road), Kumasi</address>
+              <div class="branch-top"><h3>Ahinsan</h3><span class="open-badge">
+                <span class="status-dot status-dot-pulse" aria-hidden="true"></span>
+              Open 24/7</span></div>
+              <address><i class="bi bi-geo-alt" aria-hidden="true"></i>Plot 6 Block J, Ahinsan (Off Lake Road), Kumasi</address>
               <dl class="branch-meta">
                 <div><dt>Services</dt><dd>OPD, Renal &amp; Dialysis Unit, specialist clinics, laboratory, pharmacy &amp; delivery</dd></div>
                 <div><dt>Phone</dt><dd><a href="tel:+233322046483">0322 046 483</a> · <a href="tel:+233598600862">059 8600 862</a></dd></div>
               </dl>
               <div class="branch-actions">
                 <a href="#book" class="btn btn-ink" data-branch="Ahinsan (Off Lake Road)">Book at Ahinsan</a>
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=Pillmart%20Pharmacy%20Ahinsan%20Lake%20Road%20Kumasi%20Ghana" class="btn btn-outline-ink" target="_blank" rel="noopener">Get directions</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Pillmart%20Pharmacy%20Ahinsan%20Lake%20Road%20Kumasi%20Ghana" class="btn btn-outline-ink" target="_blank" rel="noopener"><i class="bi bi-signpost-2" aria-hidden="true"></i> Directions</a>
               </div>
             </div>
           </article>
         </div>
         <div class="col-lg-6">
-          <article class="branch-card reveal" id="branch-sgmall">
+          <article class="branch-card reveal" style="--d:1" id="branch-sgmall">
             <div class="branch-map">
               <iframe title="Map of Pillmart SG Mall branch" src="https://maps.google.com/maps?q=Semanhyia%20Golden%20Mall%20Top%20High%20KNUST%20Road%20Kumasi&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
             <div class="branch-body">
-              <div class="branch-top"><h3>SG Mall</h3><span class="open-badge"><span class="status-dot" aria-hidden="true"></span>Open 24/7</span></div>
-              <address>Semanhyia Golden Mall, Top High – KNUST Rd, behind Luv FM, Kumasi · GPS AK-251-4772</address>
+              <div class="branch-top"><h3>SG Mall</h3><span class="open-badge"><span class="status-dot status-dot-pulse" aria-hidden="true"></span>Open 24/7</span></div>
+              <address><i class="bi bi-geo-alt" aria-hidden="true"></i>Semanhyia Golden Mall, Top High – KNUST Rd, behind Luv FM, Kumasi · GPS AK-251-4772</address>
               <dl class="branch-meta">
                 <div><dt>Services</dt><dd>Walk-in pharmacy, NHIS &amp; private OPD, laboratory, renal care support &amp; delivery</dd></div>
                 <div><dt>Phone</dt><dd><a href="tel:+233322046483">0322 046 483</a> · <a href="tel:+233598600862">059 8600 862</a></dd></div>
               </dl>
               <div class="branch-actions">
                 <a href="#book" class="btn btn-ink" data-branch="SG Mall (Top High)">Book at SG Mall</a>
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=SG%20Mall%20Semanhyia%20Golden%20Mall%20Top%20High%20Kumasi%20Ghana" class="btn btn-outline-ink" target="_blank" rel="noopener">Get directions</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=SG%20Mall%20Semanhyia%20Golden%20Mall%20Top%20High%20Kumasi%20Ghana" class="btn btn-outline-ink" target="_blank" rel="noopener"><i class="bi bi-signpost-2" aria-hidden="true"></i> Directions</a>
               </div>
             </div>
           </article>
@@ -798,9 +937,15 @@
     <div class="container">
       <div class="row gy-5 gx-xl-5">
         <div class="col-lg-4">
-          <h2 class="section-title reveal" id="faq-title">Frequently asked questions</h2>
-          <p class="section-lead reveal">Can’t find what you need? Our team answers on WhatsApp at any hour.</p>
-          <a href="https://wa.me/233598600862" class="btn btn-outline-ink mt-2 reveal" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> Chat with us</a>
+          <div class="sticky-col">
+            <h2 class="section-title reveal" id="faq-title">Frequently asked questions</h2>
+            <p class="section-lead reveal">Can’t find what you need? Our team answers on WhatsApp at any hour.</p>
+            <div class="faq-help reveal">
+              <div class="faq-help-row"><i class="bi bi-clock-history" aria-hidden="true"></i><span><strong>Opening hours</strong>24 hours · 7 days · both branches</span></div>
+              <div class="faq-help-row"><i class="bi bi-telephone" aria-hidden="true"></i><span><strong>Helpline</strong><a href="tel:+233322046483">0322 046 483</a></span></div>
+              <a href="https://wa.me/233598600862" class="btn btn-ink w-100 mt-2" target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i> Chat with us</a>
+            </div>
+          </div>
         </div>
         <div class="col-lg-8">
           <div class="accordion faq reveal" id="faqAccordion">
@@ -838,7 +983,12 @@
   <section class="contact-band" aria-labelledby="contact-title">
     <div class="container">
       <div class="contact-inner reveal">
-        <div>
+        <svg class="contact-deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+          <rect x="62" y="8" width="76" height="184" rx="38" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="62" y1="100" x2="138" y2="100" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <div class="contact-text">
+          <span class="contact-live"><span class="status-dot status-dot-pulse" aria-hidden="true"></span>Open now · Kumasi <span data-kumasi-time>--:--</span></span>
           <h2 id="contact-title">Need care now? We’re open 24 hours.</h2>
           <p>Call our helpline or walk in to either branch, any time of day.</p>
         </div>
@@ -857,7 +1007,7 @@
     <div class="row gy-5">
       <div class="col-lg-4">
         <a href="#top" class="brand footer-brand">
-          <img src="assets/images/pillmart-logo.png" alt="Pillmart Pharmacy & Clinic" width="140" height="54" loading="lazy" class="brand-logo">
+          <img src="assets/images/pillmart-logo.png" alt="Pillmart Pharmacy & Clinic" width="196" height="75" loading="lazy" class="brand-logo">
           <span class="brand-text" aria-hidden="true"><strong>Pill Mart</strong><small>Pharmacy &amp; Clinic</small></span>
         </a>
         <p class="footer-about">HeFRA and Pharmacy Council of Ghana licensed. NHIS-accredited clinic, dialysis and pharmacy, open 24 hours in Kumasi.</p>
@@ -910,14 +1060,13 @@
 <div class="float-actions">
   <a href="https://wa.me/233598600862" class="float-btn float-wa" target="_blank" rel="noopener" aria-label="Chat with Pillmart on WhatsApp">
     <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    <span class="float-label">Chat with us</span>
   </a>
   <a href="tel:+233322046483" class="float-btn float-call" aria-label="Call Pillmart on 0322 046 483">
     <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+    <span class="float-label">Call 24/7</span>
   </a>
 </div>
-<button type="button" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
-
-<!-- <a href="https://wa.me/233598600862" class="float-wa" target="_blank" rel="noopener" aria-label="Chat with Pillmart on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a> -->
 <button type="button" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
 
 <div class="modal fade gallery-modal" id="galleryModal" tabindex="-1" aria-label="Image viewer" aria-hidden="true">
